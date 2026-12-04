@@ -68,7 +68,7 @@ def main():
     # zoom on the ETT cluster: nine of sixteen points sit in x<=7, y<=2.5
     ax.add_patch(Rectangle((0.15, 0.12), 6.85, 2.35, fill=False,
                            edgecolor="0.45", lw=0.8, linestyle=":"))
-    axin = ax.inset_axes([0.04, 0.58, 0.34, 0.34])
+    axin = ax.inset_axes([0.08, 0.55, 0.32, 0.32])
     for x, y, d, bb in pts:
         axin.scatter(x, y, s=24, color=colors.get(d, "k"), marker=marker.get(bb, "o"),
                      edgecolor="white", linewidth=0.5, zorder=3)
