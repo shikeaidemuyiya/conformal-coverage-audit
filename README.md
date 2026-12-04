@@ -29,8 +29,7 @@ sci2/
 ├── paper/
 │   ├── manuscript.md             # readable Markdown manuscript
 │   ├── references.bib
-│   ├── figures/                  # the five figure files used by the LaTeX source
-│   └── latex/                    # main.tex, sn-jnl.cls, sn-basic.bst, main.pdf
+│   └── latex/                    # main.tex, sn-jnl.cls, sn-basic.bst, main.pdf, figures/
 ├── requirements.txt
 └── LICENSE
 ```
@@ -126,11 +125,11 @@ python run_selection_deployable.py   # -> selection_deployable.csv
 | Table 5 (what each correction closes) | `decay_front.csv` + `c1b_var_drift.csv` + `*_hetnorm_ladder.csv` | as above |
 | Table 6 (deployable selection keys) | `results/width_stability_key.csv` | `probe_decay_front.py` |
 | Table 7 (tracking–stability budget) | `results/decay_front.csv` (medians) | `probe_decay_front.py` |
-| Figure 1 (ladder morphology) | `paper/figures/fig1_ladder.png` | `make_fig134.py` |
-| Figure 2 (16-combination L4big grid) | `paper/figures/fig3_grid_L4big.png` | `make_fig134.py` |
-| Figure 3 (failure map) | `paper/figures/fig5_failure_map.png` | `make_fig5.py` |
-| Figure 4 (variance-drift probe) | `paper/figures/fig4_var_drift.png` | `make_fig134.py` |
-| Figure 5 (tracking–stability frontier) | `paper/figures/fig6_frontier.png` | `make_fig6.py` |
+| Figure 1 (ladder morphology) | `paper/latex/figures/fig1_ladder.png` | `make_fig134.py` |
+| Figure 2 (16-combination L4big grid) | `paper/latex/figures/fig3_grid_L4big.png` | `make_fig134.py` |
+| Figure 3 (failure map) | `paper/latex/figures/fig5_failure_map.png` | `make_fig5.py` |
+| Figure 4 (variance-drift probe) | `paper/latex/figures/fig4_var_drift.png` | `make_fig134.py` |
+| Figure 5 (tracking–stability frontier) | `paper/latex/figures/fig6_frontier.png` | `make_fig6.py` |
 
 **Naming note.** The figure filenames (`fig3_*`, `fig5_*`, `fig6_*`) are legacy internal
 numbering from earlier drafts. The mapping to the figures of the paper is the one above.
@@ -162,7 +161,7 @@ pdflatex main
 pdflatex main
 ```
 
-`sn-jnl.cls` and `sn-basic.bst` are included. The figures are read from `../figures/`.
+`sn-jnl.cls` and `sn-basic.bst` are included. The figures are read from `figures/` inside the same `latex/` directory, so the folder is self-contained apart from `../references.bib`.
 
 ---
 

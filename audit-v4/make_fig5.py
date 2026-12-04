@@ -18,7 +18,7 @@ import pandas as pd
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, "results")
-FIG = os.path.abspath(os.path.join(BASE, "..", "paper", "figures"))
+FIG = os.path.abspath(os.path.join(BASE, "..", "paper", "latex", "figures"))
 
 
 def main():
@@ -39,10 +39,13 @@ def main():
             "ELECTRICITY": "Electricity", "TRAFFIC": "Traffic"}
     bbname = {"dlinear": "D", "patchtst": "P", "itransformer": "iT"}
     from matplotlib.lines import Line2D
+    from matplotlib.patches import Rectangle
     marker = {"dlinear": "o", "patchtst": "s", "itransformer": "^"}
+    pts = []
     for (d, bb), row in piv.iterrows():
         x = float(row[("obs", "L2")] / row[("null_q95", "L2")])
         y = float(row[("obs", "L4big")] / row[("null_q95", "L4big")])
+        pts.append((x, y, d, bb))
         ax.scatter(x, y, s=62, color=colors.get(d, "k"), marker=marker.get(bb, "o"),
                    edgecolor="white", linewidth=0.7, zorder=3)
     order = ["ETTH1", "ETTH2", "ETTM1", "ETTM2", "ELECTRICITY", "TRAFFIC"]
@@ -62,6 +65,20 @@ def main():
     ax.set_title("Failure-type map, null-band-normalized coordinates (>1 = out of band)")
     ax.set_xlim(0, None)
     ax.set_ylim(0, None)
+    # zoom on the ETT cluster: nine of sixteen points sit in x<=7, y<=2.5
+    ax.add_patch(Rectangle((0.15, 0.12), 6.85, 2.35, fill=False,
+                           edgecolor="0.45", lw=0.8, linestyle=":"))
+    axin = ax.inset_axes([0.04, 0.58, 0.34, 0.34])
+    for x, y, d, bb in pts:
+        axin.scatter(x, y, s=24, color=colors.get(d, "k"), marker=marker.get(bb, "o"),
+                     edgecolor="white", linewidth=0.5, zorder=3)
+    axin.axhline(1.0, color="grey", lw=0.7, linestyle="--")
+    axin.axvline(1.0, color="grey", lw=0.7, linestyle="--")
+    axin.set_xlim(0, 7)
+    axin.set_ylim(0, 2.5)
+    axin.tick_params(labelsize=5, length=2)
+    axin.grid(True, alpha=0.25)
+    axin.set_title("ETT cluster (zoom)", fontsize=6.5, pad=2)
     fig.tight_layout()
     p = os.path.join(OUT, "fig5_failure_map.png")
     fig.savefig(p)

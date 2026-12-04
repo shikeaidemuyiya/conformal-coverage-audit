@@ -19,7 +19,7 @@ import pandas as pd
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(BASE, "results")
-FIG = os.path.abspath(os.path.join(BASE, "..", "paper", "figures"))
+FIG = os.path.abspath(os.path.join(BASE, "..", "paper", "latex", "figures"))
 
 METHODS = ["static", "qtd.5", "qtd.3", "qt.05", "qt.20"]
 ETT = ("etth1", "etth2", "ettm1", "ettm2")
@@ -32,7 +32,7 @@ def main():
     df = pd.read_csv(os.path.join(RES, "decay_front.csv"), encoding="utf-8-sig")
     df = df[df["combo"].str.startswith(ETT)]
 
-    fig, ax = plt.subplots(figsize=(7.3, 4.5), dpi=300)
+    fig, ax = plt.subplots(figsize=(7.3, 4.5), dpi=600)
     for _, g in df.groupby("combo"):
         g = g.set_index("method").loc[METHODS]
         ax.plot(g["width_cv"], g["L4big"], color="#9a9a9a", lw=1.2, marker="o",

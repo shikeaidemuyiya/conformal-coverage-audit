@@ -22,7 +22,7 @@ from matplotlib.lines import Line2D
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(BASE, "results")
-FIG = os.path.abspath(os.path.join(BASE, "..", "paper", "figures"))
+FIG = os.path.abspath(os.path.join(BASE, "..", "paper", "latex", "figures"))
 
 DPI = 600
 
