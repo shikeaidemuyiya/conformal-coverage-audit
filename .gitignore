@@ -1,0 +1,29 @@
+# ---- large or reproducible artifacts (not versioned) ----
+audit-v4/cache/
+audit-v4/data/
+audit-v4/.venv/
+paper/sci2_submission.zip
+paper/figures/_orig/
+# figure scripts write a copy into results/; paper/figures/ is canonical
+audit-v4/results/*.png
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---- latex build artifacts (main.pdf is kept on purpose) ----
+paper/latex/*.aux
+paper/latex/*.log
+paper/latex/*.out
+paper/latex/*.blg
+paper/latex/*.synctex.gz
+paper/latex/*.toc
+
+# ---- OS ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- working notes, not part of the study ----
+research-proposal-*.md

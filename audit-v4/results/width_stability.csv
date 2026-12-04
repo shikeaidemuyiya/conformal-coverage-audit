@@ -1,0 +1,7 @@
+﻿combo,gain,width_cv_median,width_cv_p90,width_p99_over_p50,width_p1_over_p50,step_over_width
+etth1_dlinear,0.05,0.3242,0.4112,1.825,0.514,0.05
+etth1_dlinear,0.2,0.4218,0.4896,2.502,0.324,0.2
+ettm1_dlinear,0.05,0.3965,0.4629,2.37,0.298,0.05
+ettm1_dlinear,0.2,0.5053,0.6269,2.943,0.205,0.2
+ettm2_dlinear,0.05,0.3935,0.5236,2.155,0.504,0.05
+ettm2_dlinear,0.2,0.4578,0.5869,2.624,0.368,0.2

@@ -1,0 +1,8 @@
+﻿dataset,backbone,aci_geff_p10,aci_geff_median,aci_geff_p90,aci_geff_spread,qmap_convexity,qt_gain_nominal
+ETTH1,dlinear,2.38,6.894,13.083,5.5,1.29,0.05
+ETTH1,patchtst,2.139,5.469,11.95,5.59,1.21,0.05
+ETTH1,itransformer,2.411,6.018,12.561,5.21,1.17,0.05
+ETTH2,dlinear,2.103,5.377,11.067,5.26,1.0,0.05
+ETTH2,itransformer,2.656,5.145,10.292,3.88,1.05,0.05
+ETTM1,dlinear,2.573,5.901,11.742,4.56,1.48,0.05
+ETTM2,dlinear,1.807,4.352,11.706,6.48,1.16,0.05

@@ -1,0 +1,4 @@
+method,gamma,level,grain,marg,L0,L1,L2,L3,L4,L4big,joint,winkler,width,width_p50,width_p90,width_p95,width_raw_p50,width_raw_p95
+static-norm,,80,"cell (c,h), score |y-yp|/sig, sig=a+b*sig_in fitted on cal + floor p10(cal)",0.8385,0.0385,0.0617,0.099,0.1215,0.2,0.1747,0.0,6.84,4.026,2.686,8.464,8.945,2.691,8.947
+static-norm,,90,"cell (c,h), score |y-yp|/sig, sig=a+b*sig_in fitted on cal + floor p10(cal)",0.9296,0.0296,0.0382,0.0634,0.0757,0.2012,0.2012,0.0196,9.13,6.126,3.849,13.528,14.433,3.875,14.433
+static-norm,,95,"cell (c,h), score |y-yp|/sig, sig=a+b*sig_in fitted on cal + floor p10(cal)",0.9704,0.0204,0.0268,0.038,0.0463,0.2044,0.2044,0.1451,11.64,8.489,5.332,19.187,20.186,5.467,20.225

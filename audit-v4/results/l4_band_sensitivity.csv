@@ -1,0 +1,5 @@
+﻿dataset,backbone,L4big_pooled,L4big_perchannel,shape_pooled,shape_perchannel
+ETTH1,dlinear,0.0593,0.0648,0.0402,0.097
+ETTH2,dlinear,0.2313,0.3213,0.136,0.2248
+ETTM1,dlinear,0.2044,0.0879,0.1959,0.1304
+ETTM2,dlinear,0.3409,0.3948,0.2592,0.3074

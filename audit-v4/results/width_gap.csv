@@ -1,0 +1,17 @@
+dataset,backbone,static_halfwidth,oracle_halfwidth,width_ratio_median,width_ratio_mean,width_ratio_p90
+ELECTRICITY,dlinear,533.835,696.933,1.1,1.198,1.524
+ELECTRICITY,itransformer,564.008,724.572,1.083,1.251,1.435
+ETTH1,dlinear,5.138,4.886,0.709,0.772,1.247
+ETTH1,itransformer,5.254,4.841,0.668,0.75,1.258
+ETTH1,patchtst,5.286,4.714,0.666,0.732,1.202
+ETTH2,dlinear,6.965,8.947,1.281,1.239,1.534
+ETTH2,itransformer,7.005,8.557,1.177,1.191,1.513
+ETTH2,patchtst,6.941,8.473,1.21,1.198,1.498
+ETTM1,dlinear,4.321,4.056,0.779,0.82,1.091
+ETTM1,itransformer,4.266,4.081,0.754,0.868,1.19
+ETTM1,patchtst,4.326,4.104,0.773,0.882,1.279
+ETTM2,dlinear,5.143,6.521,1.27,1.209,1.589
+ETTM2,itransformer,5.268,6.605,1.265,1.177,1.586
+ETTM2,patchtst,5.193,6.506,1.257,1.191,1.525
+TRAFFIC,dlinear,0.061,0.068,1.125,1.195,1.567
+TRAFFIC,itransformer,0.049,0.056,1.185,1.233,1.63
