@@ -1,4 +1,4 @@
-\begin{thebibliography}{30}
+\begin{thebibliography}{42}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{{#1}}
 \providecommand{\urlprefix}{URL }
@@ -54,6 +54,13 @@ Bhatnagar A, Wang H, Xiong C, et~al (2023) Improved online conformal prediction
 Christoffersen PF (1998) Evaluating interval forecasts. International Economic
   Review 39(4):841--862
 
+\bibitem[{Cleaveland et~al.(2024)Cleaveland, Lee, Pappas, and
+  Lindemann}]{cleaveland2024lcp}
+Cleaveland M, Lee I, Pappas GJ, et~al (2024) Conformal prediction regions for
+  time series using linear complementarity programming. Proceedings of the AAAI
+  Conference on Artificial Intelligence 38(19):20984--20992.
+  \doi{10.1609/aaai.v38i19.30089}
+
 \bibitem[{{Dua, Dheeru and Graff, Casey}(2019)}]{uci321}
 {Dua, Dheeru and Graff, Casey} (2019) {UCI} machine learning repository:
   Electricity load diagrams, dataset {LD2011\_2014} (id 321).
@@ -62,6 +69,11 @@ Christoffersen PF (1998) Evaluating interval forecasts. International Economic
   2015-03-12); the audited file is the TSLib-standard derived
   \texttt{electricity.csv} (26{,}304$\times$321), whose local MD5 is recorded
   in the reproducibility appendix (no canonical hash published upstream)
+
+\bibitem[{Gan and Liu(2025)}]{gan2025euclidean}
+Gan F, Liu Y (2025) Conformal prediction for multivariate responses with
+  {E}uclidean likelihood. Journal of Multivariate Analysis 210:105494.
+  \doi{10.1016/j.jmva.2025.105494}
 
 \bibitem[{Geyer(1992)}]{geyer1992}
 Geyer CJ (1992) Practical {M}arkov chain {M}onte {C}arlo. Statistical Science
@@ -86,6 +98,22 @@ Godahewa R, Bergmeir C, Webb GI, et~al (2021) Monash time series forecasting
   archive. In: International Joint Conference on Neural Networks (IJCNN), data:
   Zenodo record 4656132
 
+\bibitem[{Hallberg~Szabadv{\'a}ry and L{\"o}fstr{\"o}m(2026)}]{hallberg2026aci}
+Hallberg~Szabadv{\'a}ry J, L{\"o}fstr{\"o}m T (2026) Beyond conformal
+  predictors: Adaptive conformal inference with confidence predictors. Pattern
+  Recognition 170:111999. \doi{10.1016/j.patcog.2025.111999}
+
+\bibitem[{Jin and Ren(2025)}]{jin2025selection}
+Jin Y, Ren Z (2025) Confidence on the focal: Conformal prediction with
+  selection-conditional coverage. Journal of the Royal Statistical Society:
+  Series B (Statistical Methodology) 87(4):1239--1259.
+  \doi{10.1093/jrsssb/qkaf016}
+
+\bibitem[{Jun and Ohn(2026)}]{jun2026retro}
+Jun J, Ohn I (2026) Online conformal inference with retrospective adjustment
+  for faster adaptation to distribution shift. Pattern Recognition 180:114406.
+  \doi{10.1016/j.patcog.2026.114406}
+
 \bibitem[{Kupiec(1995)}]{kupiec1995}
 Kupiec PH (1995) Techniques for verifying the accuracy of risk measurement
   models. Journal of Derivatives 3(2):73--84
@@ -99,6 +127,16 @@ Lai G, Chang WC, Yang Y, et~al (2018) Modeling long- and short-term temporal
 Liu Y, Hu T, Zhang H, et~al (2024) {iTransformer}: Inverted transformers are
   effective for time series forecasting. In: International Conference on
   Learning Representations (ICLR)
+
+\bibitem[{Marques(2025)}]{marques2025universal}
+Marques FPC (2025) Universal distribution of the empirical coverage in split
+  conformal prediction. Statistics \& Probability Letters 219:110350.
+  \doi{10.1016/j.spl.2024.110350}
+
+\bibitem[{Nanopoulos and Buza(2025)}]{nanopoulos2025ood}
+Nanopoulos A, Buza K (2025) Conformal prediction for out-of-distribution
+  time-series classification. Applied Intelligence 55(11).
+  \doi{10.1007/s10489-025-06708-7}
 
 \bibitem[{Nie et~al.(2023)Nie, Nguyen, Sinthong, and Kalagnanam}]{nie2023}
 Nie Y, Nguyen NH, Sinthong P, et~al (2023) A time series is worth 64 words:
@@ -117,6 +155,16 @@ Politis DN, Romano JP (1994) The stationary bootstrap. Journal of the American
 \bibitem[{Romano et~al.(2019)Romano, Patterson, and Candes}]{romano2019}
 Romano Y, Patterson E, Candes E (2019) Conformalized quantile regression. In:
   Advances in Neural Information Processing Systems 32 (NeurIPS)
+
+\bibitem[{Schlembach et~al.(2025)Schlembach, Smirnov, Koprinska, and
+  Winands}]{schlembach2025multistep}
+Schlembach F, Smirnov E, Koprinska I, et~al (2025) Conformal multistep-ahead
+  multivariate time-series forecasting. Machine Learning 114(7).
+  \doi{10.1007/s10994-024-06722-9}
+
+\bibitem[{Sesia and Favaro(2026)}]{sesia2026elements}
+Sesia M, Favaro S (2026) Elements of conformal prediction. Annual Review of
+  Statistics and Its Application \doi{10.1146/annurev-statistics-042925-071657}
 
 \bibitem[{Sun and Yu(2024)}]{copulacpts2024}
 Sun SH, Yu R (2024) Copula conformal prediction for multi-step time series
@@ -141,6 +189,12 @@ Xu C, Jiang H, Xie Y (2024) Conformal prediction for multi-dimensional time
   series by ellipsoidal sets. In: Proceedings of the 41st International
   Conference on Machine Learning (ICML), pp 55076--55099
 
+\bibitem[{Yu et~al.(2025)Yu, Cao, Wang, Yang, Deng, Hu, Luo, and
+  Zhou}]{yu2025dual}
+Yu Q, Cao Z, Wang R, et~al (2025) Dual-splitting conformal prediction for
+  multi-step time series forecasting. Applied Soft Computing 184:113825.
+  \doi{10.1016/j.asoc.2025.113825}
+
 \bibitem[{Zaffran et~al.(2022)Zaffran, F{\'e}ron, Goude, Josse, and
   Dieuleveut}]{zaffran2022}
 Zaffran M, F{\'e}ron O, Goude Y, et~al (2022) Adaptive conformal predictions
@@ -152,10 +206,21 @@ Zeng A, Chen M, Zhang L, et~al (2023) Are transformers effective for time
   series forecasting? In: Proceedings of the AAAI Conference on Artificial
   Intelligence, pp 11121--11130
 
+\bibitem[{Zhang and Zhou(2025)}]{zhang2025industrial}
+Zhang R, Zhou P (2025) Uncertainty quantification based on conformal prediction
+  for industrial time series with distribution shift. IEEE Transactions on
+  Industrial Informatics 21(5):3676--3685. \doi{10.1109/TII.2025.3529920}
+
 \bibitem[{Zhou et~al.(2021)Zhou, Zhang, Peng, Zhang, Li, Xiong, and
   Zhang}]{zhou2021}
 Zhou H, Zhang S, Peng J, et~al (2021) Informer: Beyond efficient transformer
   for long sequence time-series forecasting. In: Proceedings of the AAAI
   Conference on Artificial Intelligence, pp 11106--11115
+
+\bibitem[{Zou et~al.(2026)Zou, Feng, Li, and Wang}]{zou2026horizon}
+Zou J, Feng E, Li P, et~al (2026) Horizon-aware group-conditional conformal
+  prediction: Post-hoc shrinkage for sparse multi-horizon coverage auditing.
+  Machine Learning with Applications 26:101038.
+  \doi{10.1016/j.mlwa.2026.101038}
 
 \end{thebibliography}
