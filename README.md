@@ -184,10 +184,12 @@ If you use the instrument or the result tables, please cite the paper and the ar
             Audit of Conformal Interval Forecasts for Time Series},
   author = {Wei, Peng and Jiang, Hao and Li, Jiaqi and Gao, Yunjie and Huang, Shiqi and Wang, He},
   year   = {2026},
-  note   = {Code and results: https://github.com/<USER>/<REPO>},
-  doi    = {10.5281/zenodo.XXXXXXX}
+  note   = {Code and results: https://github.com/shikeaidemuyiya/conformal-coverage-audit},
+  doi    = {10.5281/zenodo.24808403}
 }
 ```
+
+Archived release: [10.5281/zenodo.24808403](https://doi.org/10.5281/zenodo.24808403).
 
 ---
 

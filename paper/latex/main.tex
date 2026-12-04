@@ -504,7 +504,7 @@ The audit is diagnostic; the applied question is what a paper should report so t
 
 \textbf{Splits.} ETTh/h2 (0, 8640)/(8640, 11520)/(11520, 14400); ETTm $\times4$; Electricity TSLib (0, 18412)/(18412, 21444)/(21444, 26304). Chronological only; no shuffling.
 
-\textbf{Code.} Audit instrument (\texttt{null\_band.py}, shared-index block bootstrap; \texttt{metrics.py}, \texttt{protocol.py}), backbones (\texttt{patchtst.py}, \texttt{itransformer.py}, \texttt{torch\_backbone.py}), runners for every table, self-checks (\texttt{run\_fdr\_selfcheck.py}), and all CSVs (\texttt{grid\_summary\_95.csv}, \texttt{null\_band.csv}/\texttt{null\_band\_robust.csv} 16$\times$3 block lengths, \texttt{fdr\_selfcheck.csv}, \texttt{autocorr\_block.csv}, \texttt{width\_gap.csv}, \texttt{gap\_p90\_check.csv}, \texttt{l4eff\_*.csv}, \texttt{selection\_*.csv}, \texttt{decay\_front.csv}, \texttt{width\_stability\_key.csv}, \texttt{multiseed.csv}, 16 ladders + 16 hetnorm ladders) released with the paper. Figures: fig1 (ladder morphology), fig3 (16-combination L4big grid), fig4 (variance-drift probe), fig5 (failure map, null-band-normalized coordinates), fig6 (tracking--stability frontier, CV $\times$ L4big).
+\textbf{Code.} Audit instrument (\texttt{null\_band.py}, shared-index block bootstrap; \texttt{metrics.py}, \texttt{protocol.py}), backbones (\texttt{patchtst.py}, \texttt{itransformer.py}, \texttt{torch\_backbone.py}), runners for every table, self-checks (\texttt{run\_fdr\_selfcheck.py}), and all CSVs (\texttt{grid\_summary\_95.csv}, \texttt{null\_band.csv}/\texttt{null\_band\_robust.csv} 16$\times$3 block lengths, \texttt{fdr\_selfcheck.csv}, \texttt{autocorr\_block.csv}, \texttt{width\_gap.csv}, \texttt{gap\_p90\_check.csv}, \texttt{l4eff\_*.csv}, \texttt{selection\_*.csv}, \texttt{decay\_front.csv}, \texttt{width\_stability\_key.csv}, \texttt{multiseed.csv}, 16 ladders + 16 hetnorm ladders) released at \url{https://doi.org/10.5281/zenodo.24808403}. Figures: fig1 (ladder morphology), fig3 (16-combination L4big grid), fig4 (variance-drift probe), fig5 (failure map, null-band-normalized coordinates), fig6 (tracking--stability frontier, CV $\times$ L4big).
 
 \section*{Declarations}
 
@@ -520,7 +520,9 @@ The audit is diagnostic; the applied question is what a paper should report so t
 
 \textbf{Consent for publication.} Not applicable.
 
-\textbf{Data availability.} All datasets used in this study are public (Section~\ref{sec:repro}). The audit code, result tables, and per-configuration CSV files will be released with the paper.
+\textbf{Data availability.} All datasets used in this study are public (Section~\ref{sec:repro}). The audit code, result tables and per-configuration CSV files are available at \url{https://github.com/shikeaidemuyiya/conformal-coverage-audit} and archived at \url{https://doi.org/10.5281/zenodo.24808403}.
+
+\textbf{Code availability.} The audit instrument, backbone implementations, experiment runners and the scripts that regenerate every table and figure are archived with the result tables at \url{https://doi.org/10.5281/zenodo.24808403}.
 
 \textbf{AI-assisted content.} All data and experimental results reported in this paper are real empirical measurements of the described runs. Generative AI tools were used to assist in producing figures and in preparing parts of the code and manuscript text; the authors reviewed, verified, and edited all such output and take full responsibility for the content of this publication.
 

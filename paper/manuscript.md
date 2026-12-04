@@ -399,7 +399,8 @@ The audit is diagnostic; the applied question is what a paper should report so t
 - **Ethics approval:** Not applicable. Only publicly available, de-identified benchmark datasets were used; no human participants or animals were involved.
 - **Consent to participate:** Not applicable.
 - **Consent for publication:** Not applicable.
-- **Data availability:** All datasets public (Section 9); audit code and result CSVs released with the paper.
+- **Data availability:** All datasets public (Section 9). Code, result tables and per-configuration CSVs: https://github.com/shikeaidemuyiya/conformal-coverage-audit, archived at https://doi.org/10.5281/zenodo.24808403.
+- **Code availability:** The audit instrument, backbone implementations, runners and every table/figure script are archived with the results at https://doi.org/10.5281/zenodo.24808403.
 - **AI-assisted content:** All data and experimental results are real empirical measurements; generative AI tools assisted in producing figures and parts of code and text, all reviewed and verified by the authors, who take full responsibility for the content.
 
 ---
